@@ -11,8 +11,8 @@ power.
 ![Signoff](https://img.shields.io/badge/signoff-0%20DRC%20%C2%B7%200%20setup%20%C2%B7%200%20hold-brightgreen)
 
 <p align="center">
-  <img src="images/layout_full.png" width="440" alt="Routed SPI master layout">
-  <img src="images/layout_zoom.png" width="440" alt="Routing detail">
+  <img src="images/layout_full.png" width="440" alt="Final routed layout with power grid">
+  <img src="images/routing.png" width="440" alt="Detailed routing">
 </p>
 
 ## Design at a glance
@@ -91,19 +91,21 @@ of each stage and what each report answers is in [`docs/flow.md`](docs/flow.md).
 | Power grid | Metal5/6 core ring, 20 vertical Metal6 stripes, Metal1 followpins |
 | Final DEF has PG stripes | 20 STRIPE + 16 RING + 336 COREWIRE shapes |
 
-## Layout
+## More views
 
-All layout views are captured directly from the **Cadence Encounter 13.10 GUI**
-(`dumpToGIF`): the full routed block (standard cells, Metal5/6 VDD/VSS core
-rings, Metal1 followpins, and M1–M4 signal routing) and a zoomed core detail
-view.
+All views are captured directly from the **Cadence Encounter 13.10 GUI**
+(`dumpToGIF`) on the signed-off database (`spi_master_final.enc.dat`).
 
 <details>
-<summary>More views: Clock net &amp; Floorplan / Power grid</summary>
+<summary>Placement, clock tree, worst setup path and core zoom</summary>
 
-| Clock net (`clk`) | Floorplan &amp; Power grid |
+| Placement | Clock tree (`clk`) |
 |---|---|
-| ![Clock net](images/layout_clock.png) | ![Floorplan](images/layout_floorplan.png) |
+| ![Placement](images/placement.png) | ![Clock tree](images/clock_tree.png) |
+
+| Worst setup path | Core routing detail (zoom) |
+|---|---|
+| ![Worst setup path](images/worst_path.png) | ![Core zoom](images/layout_zoom.png) |
 
 </details>
 
