@@ -10,6 +10,11 @@ power.
 ![PDK](https://img.shields.io/badge/PDK-GPDK045%20%2F%20gsclib045-green)
 ![Signoff](https://img.shields.io/badge/signoff-0%20DRC%20%C2%B7%200%20setup%20%C2%B7%200%20hold-brightgreen)
 
+<p align="center">
+  <img src="images/layout_full.png" width="440" alt="Routed SPI master layout">
+  <img src="images/placement.png" width="440" alt="Placement and power grid">
+</p>
+
 ## Design at a glance
 
 | Item | Value |
@@ -89,11 +94,7 @@ of each stage and what each report answers is in [`docs/flow.md`](docs/flow.md).
 ## Layout
 
 <p align="center">
-  <img src="images/placement.png" width="430" alt="Placement and power grid">
-  <img src="images/layout_full.png" width="430" alt="Routed layout, GDS view">
-</p>
-<p align="center">
-  <img src="images/layout_zoom.png" width="430" alt="Routing detail">
+  <img src="images/layout_zoom.png" width="520" alt="Routing detail">
 </p>
 
 - **Placement and power grid** (from `output/spi_master_final.def` + gsclib045
